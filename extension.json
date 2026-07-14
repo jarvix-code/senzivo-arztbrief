@@ -1,0 +1,8 @@
+{
+  "name": "senzivo-arztbrief",
+  "version": "0.1.0",
+  "description": "Arztbrief-Generierung",
+  "type": "extension",
+  "senzivo_min_version": "1.0.0",
+  "repository": "https://github.com/senzivo/senzivo-arztbrief"
+}
